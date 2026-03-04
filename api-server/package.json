@@ -35,7 +35,7 @@
     "firebase-admin": "^9.6.0",
     "fluent-ffmpeg": "^2.1.2",
     "moment-timezone": "^0.5.31",
-    "node-scp": "^0.0.15",
+    "node-scp": "^0.0.25",
     "printf": "^0.6.1",
     "q": "^1.5.1",
     "request": "^2.88.0",
